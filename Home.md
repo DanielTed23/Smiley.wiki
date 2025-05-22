@@ -9,3 +9,13 @@ Vi har herefter arbejdet videre og fået etableret Wi-Fi-forbindelsen til ESP32�
 Med disse elementer på plads er vi klar til at fortsætte med næste del af opgaven.
 
 En ekstra udfordring opstod, da alle knapper pludselig holdt op med at virke – efter 30 minutters fejlsøgning viste det sig, at GND-ledningen var faldet ud, hvilket forårsagede fejlen. En simpel, men frustrerende fejl, som heldigvis blev løst hurtigt, da vi fandt den.
+
+**Onsdag:**
+I dag har vi implementeret deep sleep-funktionen på vores ESP32, så enheden automatisk går i strømbesparende tilstand efter inaktivitet. Dette er især vigtigt i forhold til batteridrift og lang levetid. Vi testede systemet med et eksternt 2000 mAh-batteri for at sikre, at alt stadig fungerede uden USB-strøm — og det gjorde det.
+
+Inden vi gik hjem, sørgede vi for at oplade batteriet så meget som muligt for at teste, hvor længe systemet kunne køre på ren batteridrift til næste dag.
+
+**Torsdag:**
+Vi startede dagen med at tjekke batteritilstanden, og vi konstaterede desværre, at batteriet var helt afladet. Vi ved ikke præcist, hvor meget strøm der var tilbage i batteriet, da vi forlod det onsdag, men vi kunne ikke lade det fuldt op, da vi havde begrænset tid.
+
+Det indikerer, at systemet muligvis ikke kan holde strøm en hel dag i den nuværende konfiguration — i hvert fald ikke uden optimering. Vi vil derfor overveje forbedringer, f.eks. kortere opvågningstid, flere perioder i deep sleep, eller større batteri, hvis enheden skal være fuldt bærbar over længere tid.
