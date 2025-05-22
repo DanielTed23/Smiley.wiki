@@ -1,3 +1,7 @@
+### Daniel og Zain logbog
+
+
+
 **Mandag:**
 I dag blev vi introduceret til opgaven, som går ud på at udvikle en smiley-feedbackkonsol ved hjælp af en ESP32-mikrocontroller. Vi har identificeret og samlet det nødvendige udstyr samt opsat vores arbejdsplads og softwaremiljø. Vi stødte dog på en del tekniske udfordringer, særligt med at få ESP32’en til at fungere korrekt. På trods af flere fejlforsøg lykkedes det os desværre ikke at få systemet til at virke inden dagens afslutning.
 
