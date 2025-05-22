@@ -16,6 +16,8 @@ I dag har vi implementeret deep sleep-funktionen på vores ESP32, så enheden au
 Inden vi gik hjem, sørgede vi for at oplade batteriet så meget som muligt for at teste, hvor længe systemet kunne køre på ren batteridrift til næste dag.
 
 **Torsdag:**
-Vi startede dagen med at tjekke batteritilstanden, og vi konstaterede desværre, at batteriet var helt afladet. Vi ved ikke præcist, hvor meget strøm der var tilbage i batteriet, da vi forlod det onsdag, men vi kunne ikke lade det fuldt op, da vi havde begrænset tid.
+Vi startede dagen med at tjekke batteritilstanden, og vi konstaterede desværre, at batteriet var helt afladet. Vi ved ikke præcist, hvor meget strøm der var tilbage i batteriet, da vi forlod det onsdag, men vi kunne ikke nå at lade det helt op, da vi havde begrænset tid. Det sidste batteriniveau var svært at vurdere, da indikatoren kun viste én prik.
 
-Det indikerer, at systemet muligvis ikke kan holde strøm en hel dag i den nuværende konfiguration — i hvert fald ikke uden optimering. Vi vil derfor overveje forbedringer, f.eks. kortere opvågningstid, flere perioder i deep sleep, eller større batteri, hvis enheden skal være fuldt bærbar over længere tid.
+Det indikerer, at systemet muligvis ikke kan holde strøm en hel dag i den nuværende konfiguration — i hvert fald ikke uden optimering. Vi vil derfor overveje forbedringer, f.eks. kortere opvågningstid, flere perioder i deep sleep, eller et større batteri, hvis enheden skal være fuldt bærbar over længere tid.
+
+Vi har desuden tilsluttet batteriet (som var helt afladet) til en PC for at oplade det via USB..
