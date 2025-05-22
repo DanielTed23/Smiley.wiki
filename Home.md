@@ -21,3 +21,5 @@ Vi startede dagen med at tjekke batteritilstanden, og vi konstaterede desværre,
 Det indikerer, at systemet muligvis ikke kan holde strøm en hel dag i den nuværende konfiguration — i hvert fald ikke uden optimering. Vi vil derfor overveje forbedringer, f.eks. kortere opvågningstid, flere perioder i deep sleep, eller et større batteri, hvis enheden skal være fuldt bærbar over længere tid.
 
 Vi har desuden tilsluttet batteriet (som var helt afladet) til en PC for at oplade det via USB..
+
+Vi har nu også fået sat MQTT op og får sendt data til vores lærers server, så han kan følge med i de registrerede feedback-tryk og deres tidspunkter.
