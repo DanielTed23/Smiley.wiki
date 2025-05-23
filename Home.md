@@ -30,3 +30,5 @@ Vi har nu også fået sat MQTT op og får sendt data til vores lærers server, s
 
 **Fredag**
 Vi er mødt ind idag og batteri har stadig strøm det har kørt i lidt over 7 timer nu og køre stadig der er blevet trykket på knapperne under processen og vi vil forætte med at vente og se hvad der sker men det batteri vi har brugt er også blevet fuldt opladet til det meste
+
+Vi har observeret, at når ESP32’en går i deep sleep, så begynder den gule LED nogle gange at blinke i et stykke tid og stopper derefter. Dette er ikke noget, vi selv har implementeret i koden. Vi har en mistanke om, at det kan skyldes, at batteriet var ved at løbe tør – for den dag, vi satte den til, blev den ved med at blinke, og da vi tog den med hjem senere, blinkede den kun kortvarigt og slukkede derefter helt.
