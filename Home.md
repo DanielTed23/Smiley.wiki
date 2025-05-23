@@ -29,4 +29,4 @@ Vi har desuden tilsluttet batteriet (som var helt afladet) til en PC for at opla
 Vi har nu også fået sat MQTT op og får sendt data til vores lærers server, så han kan følge med i de registrerede feedback-tryk og deres tidspunkter.
 
 **Fredag**
-Vi er mødt ind idag og batteri har stadig strøm det har kørt i lidt over 7 timer nu og køre stadig der er blevet trykket på knapperne under processen og vi vil forætte med at vente og se hvad der sker
+Vi er mødt ind idag og batteri har stadig strøm det har kørt i lidt over 7 timer nu og køre stadig der er blevet trykket på knapperne under processen og vi vil forætte med at vente og se hvad der sker men det batteri vi har brugt er også blevet fuldt opladet til det meste
